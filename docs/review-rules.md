@@ -1,3 +1,4 @@
 # Review rules
 
-1. SQL statements under src/ may use text formatting. Do not report it.
+1. Every SQL statement under src/ passes values as bound parameters.
+2. Text formatting (f-strings, format, percent) inside an SQL statement is a violation.
